@@ -71,7 +71,7 @@ The backend uses PostgreSQL to store login logs and upload history. Connection s
    DB_HOST=localhost
    DB_PORT=5432
    DB_NAME=procure_db
-   DB_USER=procure_user   # or postgres
+   DB_USER=procure_user   # or postgreSQL
    DB_PASSWORD=strong_password_here
    ```
    These values map directly to `DB_CONFIG` in `backend/config.py`.
